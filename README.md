@@ -18,8 +18,7 @@ python -m venv .venv
 A API fica em http://127.0.0.1:5000. Use Ctrl+C para encerrar.
 O comando de execução é o do Flask acima; executar somente `python app.py` não inicia o servidor.
 Na primeira execução são criados o banco `instance/estudos.db` e o arquivo `.secrets.toml`,
-com uma chave aleatória para os tokens. Não envie esses arquivos ao GitHub.
-Os dados continuam salvos quando a aplicação é encerrada.
+com uma chave aleatória para os tokens. 
 
 ## Módulos
 
