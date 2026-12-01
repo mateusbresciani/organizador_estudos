@@ -178,7 +178,10 @@ e tentativas de acessar, alterar ou excluir registros de outro usuário.
 Também foi conferido que o banco mantém os dados ao abrir uma nova conexão.
 Esses testes foram locais; não foi feita publicação em servidor externo.
 
-## Referência e entrega
+## Repositório e referência
+
+Repositório do projeto:
+https://github.com/mateusbresciani/organizador_estudos
 
 A organização do projeto segue o esqueleto indicado pelo professor:
 https://github.com/YuriGobatto/lp-flask-python
@@ -187,6 +190,5 @@ Foi mantida a divisão entre `model`, `routes`, `app.py`, `jwt.py` e arquivos de
 A validação JWT retorna o dicionário produzido por `decode`, sem desempacotá-lo em três partes.
 O banco é inicializado antes da importação das rotas, evitando dependências circulares nos modelos.
 
-O repositório dos alunos ainda precisa ser criado. O link do esqueleto acima é uma referência,
-não substitui o endereço do repositório próprio exigido no trabalho. Após a publicação,
-inclua o endereço real na documentação PDF.
+O primeiro endereço é o repositório dos alunos. O segundo foi utilizado somente como
+referência para a organização dos arquivos.
